@@ -8,24 +8,19 @@
     "net10.0-windows7.0": []
   },
   "packageFolders": {
-    "C:\\Users\\Aaron.Mitchell\\.nuget\\packages\\": {},
-    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+    "C:\\Users\\newla\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Aaron.Mitchell\\Downloads\\Lab5-Start\\Lab5\\Lab5.csproj",
+      "projectUniqueName": "C:\\Users\\newla\\lab05\\Lab5-Start\\Lab5\\Lab5.csproj",
       "projectName": "Lab5",
-      "projectPath": "C:\\Users\\Aaron.Mitchell\\Downloads\\Lab5-Start\\Lab5\\Lab5.csproj",
-      "packagesPath": "C:\\Users\\Aaron.Mitchell\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Aaron.Mitchell\\Downloads\\Lab5-Start\\Lab5\\obj\\",
+      "projectPath": "C:\\Users\\newla\\lab05\\Lab5-Start\\Lab5\\Lab5.csproj",
+      "packagesPath": "C:\\Users\\newla\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\newla\\lab05\\Lab5-Start\\Lab5\\obj\\",
       "projectStyle": "PackageReference",
-      "fallbackFolders": [
-        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-      ],
       "configFilePaths": [
-        "C:\\Users\\Aaron.Mitchell\\AppData\\Roaming\\NuGet\\NuGet.Config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Users\\newla\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
@@ -77,7 +72,7 @@
             "privateAssets": "none"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.402/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",
